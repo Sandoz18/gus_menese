@@ -1,0 +1,14 @@
+@use 'variables' as v;
+
+@mixin bp-tablet {
+    @media (max-width: 768px) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (max-width: 1024px) {
+        @content;
+    }
+}
+
